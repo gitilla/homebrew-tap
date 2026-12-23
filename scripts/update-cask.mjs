@@ -105,8 +105,7 @@ export function renderCask({ version, armSha256, intelSha256 }) {
   sha256 arm:   "${armSha256}",
          intel: "${intelSha256}"
 
-  url "https://github.com/gitilla/gitilla/releases/download/v#{version}/Gitilla_#{version}_#{arch}.dmg",
-      verified: "github.com/gitilla/gitilla/"
+  url "https://github.com/gitilla/gitilla/releases/download/v#{version}/Gitilla_#{version}_#{arch}.dmg"
   name "Gitilla"
   desc "Fast, keyboard-friendly desktop Git client built with Tauri, React, and Rust"
   homepage "https://gitilla.github.io/"

@@ -5,8 +5,7 @@ cask "gitilla" do
   sha256 arm:   "370ce329373f8d652c9ce28f2637ce4c7bd883ec98f4fd8084481cb83e125cc9",
          intel: "e8ee5ccc015f9f728e87d1b71eedfc000afa08f83d8d313f5758d6be257949df"
 
-  url "https://github.com/gitilla/gitilla/releases/download/v#{version}/Gitilla_#{version}_#{arch}.dmg",
-      verified: "github.com/gitilla/gitilla/"
+  url "https://github.com/gitilla/gitilla/releases/download/v#{version}/Gitilla_#{version}_#{arch}.dmg"
   name "Gitilla"
   desc "Fast, keyboard-friendly desktop Git client built with Tauri, React, and Rust"
   homepage "https://gitilla.github.io/"
