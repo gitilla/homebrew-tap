@@ -1,9 +1,9 @@
 cask "gitilla" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.10.1"
-  sha256 arm:   "bc04ae2ebf395b3cafdf6270f235aeb9fc6c06090f375cde44be59548d3dc1a8",
-         intel: "78ec5a6dbb75d0ca004fa513b7fe31ae9a2505c95b507468dad8b7a001427924"
+  version "0.11.0"
+  sha256 arm:   "8da240657a3a968a51381a5c56af907b24b0cbef744e812e95ae7c4e03762291",
+         intel: "09d9f532c17eb3bf172ba7c1820627094def686225d45e89ffb9fc01525d81be"
 
   url "https://github.com/gitilla/gitilla/releases/download/v#{version}/Gitilla_#{version}_#{arch}.dmg"
   name "Gitilla"
